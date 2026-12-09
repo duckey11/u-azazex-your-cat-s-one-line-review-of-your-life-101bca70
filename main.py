@@ -9,7 +9,7 @@ import os
 
 ENTRY = (
     "I watched you trade the sunny-window job for one that emails at 2 a.m., "
-    "and now you pay a stranger $200 an hour to explain why you stare at the wall."
+    "and now you pay a stranger $200 an hour to decode why you stare at the wall."
 )
 
 OUTPUT_DIR = "/output"
